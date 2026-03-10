@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.up2school",
+    "sha256_cert_fingerprints": ["88:E2:A1:8E:C5:4C:48:35:45:E9:44:7E:1C:E2:52:53:7B:DF:E7:EA:CC:79:71:C0:A1:89:30:6F:79:12:0F:D7
+"]
+  }
+}]
